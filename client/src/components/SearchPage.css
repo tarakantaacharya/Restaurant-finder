@@ -1,0 +1,174 @@
+/* ------------------------------------------------
+   CLEAN UI + DROPDOWN FIX (absolute positioning)
+-------------------------------------------------- */
+
+* { box-sizing: border-box; }
+
+.topbar {
+  width: 100%;
+  padding: 12px 20px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+}
+
+.logo-text {
+  font-size: 20px;
+  color: #ff0050;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* HERO SECTION */
+.search-page-hero {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+  background-color: #fafafa;
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 900px;
+  text-align: center;
+  background: rgba(255,255,255,0.85);
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+}
+
+.app-logo {
+  font-size: 36px;
+  font-weight: 700;
+  color: #222;
+}
+
+.tagline {
+  color: #666;
+  margin-bottom: 18px;
+}
+
+/* Wrapper that holds input + absolute dropdown */
+.suggestions-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* SEARCH INPUT */
+.search-input-wrapper {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 10px 14px;
+  border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.search-icon { margin-right:10px; color:#999; font-size:18px; }
+
+.search-input-field {
+  flex:1;
+  border:0;
+  outline:0;
+  font-size:16px;
+  padding:8px 6px;
+  background:transparent;
+  color:#222;
+}
+
+.clear-icon { cursor:pointer; margin-left:10px; color:#999; }
+
+/* ABSOLUTE DROPDOWN */
+.suggestions-dropdown {
+  position: absolute;
+  top: 64px;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  overflow: hidden;
+}
+
+.suggestions-header {
+  padding: 10px 14px;
+  background: #fafafa;
+  font-size: 13px;
+  color: #888;
+  border-bottom: 1px solid #eee;
+}
+
+.suggestions-list {
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.suggestion-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  cursor: pointer;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.suggestion-item:hover {
+  background: #f9f9f9;
+}
+
+.suggestion-name { font-weight: 600; }
+.suggestion-meta { font-size:13px; color:#888; }
+
+/* BUTTONS */
+.action-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.search-action-btn {
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-weight: 600;
+  border: 0;
+  cursor: pointer;
+}
+
+.search-action-btn.primary {
+  background: linear-gradient(135deg,#ff0050,#e60040);
+  color: white;
+}
+
+.search-action-btn.secondary {
+  background: #fff;
+  border: 2px solid #4444ff;
+  color: #4444ff;
+}
+
+/* Stats section */
+.stats-section {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 22px;
+}
+
+.stat-number {
+  font-size: 22px;
+  color: #ff0050;
+  font-weight:700;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #777;
+}

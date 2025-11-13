@@ -1,0 +1,304 @@
+:root {
+  --accent: #ff0050;
+  --muted: #666;
+  --card-bg: #fff;
+  --bg: #fafafa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: #111;
+}
+
+/* ---------------------- TOP BAR ---------------------- */
+
+.rd-topbar {
+  width: 100%;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.rd-topbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rd-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.rd-back-btn {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  background: #fff;
+}
+
+.rd-logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.rd-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.rd-icon-btn {
+  padding: 10px;
+  background: #f6f6f6;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* ---------------------- HERO IMAGE ---------------------- */
+
+.rd-hero {
+  width: 100%;
+  height: 380px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* ---------------------- THUMBNAILS ---------------------- */
+.rd-hero-right {
+  position: absolute;
+  right: 32px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 20;
+}
+
+.rd-thumb {
+  width: 120px;
+  height: 80px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.rd-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rd-view-gallery {
+  background: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ---------------------- WHITE INFO CONTAINER ---------------------- */
+
+.rd-info-container {
+  background: white;
+  width: 100%;
+  max-width: 1200px;
+  margin: -60px auto 0;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  position: relative;
+  z-index: 30;
+}
+
+/* ---------------------- HEADLINE ---------------------- */
+
+.rd-headline {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.rd-title {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.rd-cuisines {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.rd-pill {
+  padding: 6px 14px;
+  background: #fff3d6;
+  border-radius: 20px;
+  border: 1px solid #ffe6b3;
+}
+
+.rd-address {
+  color: var(--muted);
+}
+
+.rd-subinfo {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rd-open-badge {
+  padding: 6px 12px;
+  border-radius: 16px;
+  font-weight: bold;
+}
+
+.rd-open-badge.open {
+  background: #e4f9e9;
+  color: #0c8c4c;
+}
+
+.rd-open-badge.closed {
+  background: #ffecec;
+  color: #cc2f2f;
+}
+
+.rd-cta-row {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.rd-cta {
+  padding: 8px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  background: white;
+}
+
+/* ---------------------- RIGHT RATING BOX ---------------------- */
+
+.rd-headline-right {
+  width: 280px;
+}
+
+.rd-rating-box {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ffdfe7;
+  border-radius: 12px;
+  background: #fff7fa;
+  text-align: center;
+}
+
+.rd-rating-value {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.rd-total-votes {
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+.rd-visit {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.rd-visit-btn {
+  flex: 1;
+  padding: 10px;
+  background: var(--accent);
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.rd-visit-outline {
+  flex: 1;
+  padding: 10px;
+  background: white;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ---------------------- TABS ---------------------- */
+
+.rd-tabs {
+  max-width: 1200px;
+  margin: 25px auto;
+  display: flex;
+  gap: 24px;
+  padding: 0 10px;
+}
+
+.rd-tab {
+  background: none;
+  border: none;
+  font-size: 16px;
+  padding-bottom: 8px;
+  cursor: pointer;
+  color: var(--muted);
+  border-bottom: 3px solid transparent;
+}
+
+.rd-tab.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+/* ---------------------- CONTENT ---------------------- */
+
+.rd-content {
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  padding: 0 10px;
+}
+
+.rd-section {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+.rd-desc {
+  color: var(--muted);
+}
+
+/* PHOTOS */
+
+.rd-photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.rd-photo img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 10px;
+}

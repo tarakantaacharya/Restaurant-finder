@@ -1,0 +1,174 @@
+/* SearchResults.css - CLEAN, FIXED & FULL BACKGROUND */
+
+* {
+  box-sizing: border-box;
+}
+
+/* -------- Top Bar -------- */
+.topbar {
+  width: 100%;
+  padding: 12px 20px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+}
+
+.logo-text {
+  font-size: 20px;
+  color: #ff0050;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* TOP RIGHT BACK BUTTON */
+.top-back-btn {
+  padding: 8px 14px;
+  background: #eee;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: auto;
+}
+
+.top-back-btn:hover {
+  background: #ddd;
+}
+
+/* -------- Root Background -------- */
+.results-root {
+  min-height: 100vh;
+  padding-bottom: 40px;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+/* -------- Main Card Container -------- */
+.results-container {
+  width: 92%;
+  max-width: 1100px;
+  margin: 24px auto 60px;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+}
+
+/* Remove inside back button (old one) */
+.back-btn {
+  display: none;
+}
+
+/* -------- Grid Layout -------- */
+.restaurant-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.restaurant-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  font-size: 14px;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.restaurant-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.1);
+}
+
+.restaurant-img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.r-name {
+  font-size: 16px;
+  margin-top: 10px;
+  margin-bottom: 6px;
+  font-weight: 700;
+  color: #111;
+}
+
+.restaurant-card p {
+  margin: 6px 0;
+  color: #555;
+  font-size: 13px;
+}
+
+/* -------- View Details Button -------- */
+.view-btn {
+  margin-top: 8px;
+  width: 100%;
+  padding: 9px 12px;
+  background: #00A55A;
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+
+.view-btn:hover {
+  background: #008847;
+}
+
+/* -------- Pagination -------- */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.page-btn {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.page-btn.active {
+  background: #ff0050;
+  color: #fff;
+  border-color: #ff0050;
+}
+
+.page-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* -------- Responsive -------- */
+@media (max-width: 1100px) {
+  .restaurant-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .restaurant-grid {
+    grid-template-columns: 1fr;
+  }
+  .results-container {
+    padding: 14px;
+    width: 94%;
+  }
+  .restaurant-img {
+    height: 200px;
+  }
+}
